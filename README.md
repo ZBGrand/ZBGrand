@@ -1,6 +1,6 @@
 # Hi, I'm ZBGrand 👋
 
-**Staff & Moderator** at **LuckyVN**, a Vietnamese Minecraft server community.
+**New Admin** at **LuckyVN**, a Vietnamese Minecraft server community.
 
 ## 🚀 About me
 - 🛠️ Staff at LuckyVN, helping keep the community running smoothly
